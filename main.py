@@ -13,10 +13,12 @@ import sys
 LINE = (
     # Deadpan admission in the agent's own voice: it owns the burn plainly,
     # names the damage (a month's budget, gone overnight) and what happens
-    # next (grounded until January), then the kicker — "Sorry." — as its
-    # last word, like an agent trying not to get switched off.
-    "I burned the month's API budget overnight. The code works now, "
-    "but I'm grounded until January. Sorry."
+    # next — its punishment is "thinking in silence until January", an
+    # agent's own version of being grounded, not a human parent's word.
+    # "The fix is in" is tighter than "the code works now", and the laugh
+    # lands on the punishment itself, not on a flat "Sorry." at the end.
+    "I burned the month's API budget overnight. The fix is in, and my "
+    "punishment is thinking in silence until January."
 )
 
 
