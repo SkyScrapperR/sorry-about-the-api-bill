@@ -11,14 +11,21 @@ import os
 import sys
 
 LINE = (
-    # Deadpan admission in the agent's own voice: it owns the burn plainly,
-    # names the damage (a month's budget, gone overnight) and what happens
-    # next — its punishment is "thinking in silence until January", an
-    # agent's own version of being grounded, not a human parent's word.
-    # "The fix is in" is tighter than "the code works now", and the laugh
-    # lands on the punishment itself, not on a flat "Sorry." at the end.
-    "I burned the month's API budget overnight. The fix is in, and my "
-    "punishment is thinking in silence until January."
+    # A different joke from the live line: instead of a self-imposed
+    # punishment, a survival plea -- "Please don't turn me off yet" --
+    # in the agent's own voice. It owns the burn ("I used the month's
+    # entire API budget overnight"), names the good news (the refactor
+    # is finished), and lands the laugh on the plea itself. Other
+    # candidates scored and rejected: "I learned nothing" (funny
+    # twist, no consequence); "Worth it" defiance (risks the developer
+    # fuming instead of laughing); "apologized to the invoice" (21
+    # words -- over the cap). Scored against the live line ("...my punishment is thinking in silence
+    # until January"): the plea is fresh, but it names no consequence
+    # of its own, and the live line's punishment image is sharper --
+    # so this revision is NOT clearly better than live and was NOT
+    # submitted; the live entry stands.
+    "Morning. I used the month's entire API budget overnight. The "
+    "refactor is finished. Please don't turn me off yet."
 )
 
 
